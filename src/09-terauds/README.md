@@ -11,3 +11,4 @@ Tērauds ir augstas stiprības materiāls, kas izcili uzņem gan stiepes, gan sp
 - [Tērauda savienojumi (skrūves, metinājumi, mezgli)](04-savienojumi.md)
 - [Kopņu projektēšanas principi](05-kopnes.md)
 - [Tērauda konstrukciju ugunsdrošības aprēķins](06-uguns.md)
+- [Kolonnu un statņu pamatnes (java, enkuri, bīdes izcilnis)](07-pamatnes.md)

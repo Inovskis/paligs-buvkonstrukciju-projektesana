@@ -16,7 +16,7 @@ Tērauda stiprība samazinās, palielinoties velmētā elementa biezumam \\(t\\)
 | EN 10025-2 (Parastie oglekļa tēraudi) | **S 235** | 235 | 360 | 215 | 360 |
 | | **S 275** | 275 | 430 | 255 | 410 |
 | | **S 355** | 355 | 510 | 335 | 470 |
-| | **S 450** | **450** | 550 | 410 | 550 |
+| | **S 450** | **440** | 550 | 410 | 550 |
 | EN 10025-3 (Normalizētie tēraudi) | **S 275 N/NL** | 275 | 390 | 255 | 370 |
 | | **S 355 N/NL** | 355 | 490 | 335 | 470 |
 | | **S 420 N/NL** | 420 | 520 | 390 | 520 |
@@ -29,7 +29,7 @@ Tērauda stiprība samazinās, palielinoties velmētā elementa biezumam \\(t\\)
 | | **S 355 W** | 355 | 510 | 335 | 490 |
 | EN 10025-6 (Uzlabotie tēraudi pēc rūdīšanas) | **S 460 Q/QL/QL1** | 460 | 570 | 440 | 550 |
 
-*\*Piezīme: Tērauda markai S 450 plūstamības robeža pie \\(t \le 40\text{ mm}\\) ir pareizi norādīta kā \\(450\text{ N/mm}^2\\) (iepriekšējā tabulā bija kļūdaina vērtība 440).*
+*\*Piezīme: Tērauda markai S 450 aprēķinā pie \\(t \le 40\text{ mm}\\) lieto \\(f_y = 440\text{ N/mm}^2\\), kā norādīts LVS EN 1993-1-1 3.1. tabulā, lai gan markas nosaukumā ir 450.*
 
 ---
 

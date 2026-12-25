@@ -13,8 +13,8 @@ Aprēķinot elementu un savienojumu pretestību nestspējas robežstāvoklī (UL
 | Elementi / Pārbaudes | Pretestības raksturojums | Drošības koeficients \\(\gamma_M\\) |
 | :--- | :--- | :---: |
 | Elementu un šķērsgriezumu pretestība: | | |
-| — Šķērsgriezuma nestspēja (visām klasēm) | Pretestība šķērsgriezuma plastiskai plūstamībai, ieskaitot sāniskās vērpes klupšanu | \\(\gamma_{M0} = 1.00\\) |
-| — Elementu stabilitāte (noturības pārbaudes) | Stieņu pretestība izlieces un vērpes klupšanai stieņu pārbaudēs | **\\(\gamma_{M1} = 1.00\\)** * |
+| — Šķērsgriezuma nestspēja (visām klasēm) | Pretestība šķērsgriezuma plūstamībai, ieskaitot vietējo noturību | \\(\gamma_{M0} = 1.00\\) |
+| — Elementu stabilitāte (noturības pārbaudes) | Stieņu pretestība izlieces, vērpes un sāniskās vērpes klupšanai | **\\(\gamma_{M1} = 1.00\\)** * |
 | — Stieptu šķērsgriezumu sabrukums | Pretestība trauslam sabrukumam stieptos šķēlumos pie skrūvju caurumiem | \\(\gamma_{M2} = 1.25\\) |
 | Savienojumu pretestība: | | |
 | — Skrūvju un metinātie savienojumi | Pretestība skrūvēm, kniedēm, tapām un metinātajām šuvēm | \\(\gamma_{M2} = 1.25\\) |
@@ -24,7 +24,7 @@ Aprēķinot elementu un savienojumu pretestību nestspējas robežstāvoklī (UL
 | — Kniedētie savienojumi | Kniedēto savienojumu pārbaude SLS | \\(\gamma_{M6,ser} = 1.00\\) |
 | — Augstas stiprības skrūvju iepriekšējais saspriegums | Skrūvju spriegošanas spēka pārbaude | \\(\gamma_{M7} = 1.10\\) |
 
-*\*Svarīga piezīme: LVS EN 1993-1-1/NA nosaka stabilitātes koeficientu **\\(\gamma_{M1} = 1.00\\)** (Eirokodeksa pamatdokumentā rekomendētā vērtība ir \\(1.10\\)). Tas nodrošina ekonomiskāku tērauda elementu stabilitātes aprēķinu Latvijas teritorijā.*
+*\*Svarīga piezīme: LVS EN 1993-1-1 6.1(1) 2B. piezīmē ēkām ieteiktā vērtība ir \\(\gamma_{M1} = 1.00\\), un LVS EN 1993-1-1:2005/NA:2013 nosaka lietot tieši ieteiktās vērtības. Vērtība \\(1.10\\) ir ieteikta tiltiem (EN 1993-2), nevis ēkām.*
 
 ---
 
