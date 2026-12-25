@@ -212,114 +212,88 @@ Robežstiprība uz vienu šuves garuma milimetru (aprēķināta pēc vienkāršo
 
 ## Bīdizturīgi savienojumi ar ausi (Fin Plate Joints)
 
-Šos savienojumus plaši izmanto sekundāro siju pieslēgšanai pie galvenajām sijām vai kolonnām. Tie uzņem tikai šķērsspēku (šarnīrs).
+Šos savienojumus plaši izmanto sekundāro siju pieslēgšanai pie galvenajām sijām vai kolonnām. Tie uzņem tikai šķērsspēku (šarnīrs). Pamata risinājums ir **2 × M20 8.8 vienā vertikālā rindā**; lielākām slodzēm rindu pagarina ar 3–5 × M20. M16 ausīs nelieto, lai objektā būtu viens skrūvju izmērs.
 
-### 1. Skrūvju izvietojuma robežattālumi (M16 un M20, klase 8.8)
+### 1. Kas nosaka auss izmērus
 
-| Skrūve | Urbuma \\(\phi\\) \\(d_0\\) | Minimālais malas attālums \\(e_1, e_2\\) | Minimālais solis \\(p_1\\) (rindā) | Minimālais solis \\(p_2\\) (starp rindām) |
-| :---: | :---: | :---: | :---: | :---: |
-| **M16** | 18 mm | 22 mm (\\(1.2 d_0\\)) | 40 mm (\\(2.2 d_0\\)) | 44 mm (\\(2.4 d_0\\)) |
-| **M20** | 22 mm | 27 mm (\\(1.2 d_0\\)) | 49 mm (\\(2.2 d_0\\)) | 53 mm (\\(2.4 d_0\\)) |
-
-### 2. Standarta auss plākšņu konfigurācijas
-
-| Skrūvju skaits | M16 izvietojums (solis) | M20 izvietojums (solis) | M16 auss izmēri (\\(B \times H \times t\\)) | M20 auss izmēri (\\(B \times H \times t\\)) |
-| :---: | :--- | :--- | :---: | :---: |
-| 2 skrūves | Vertikāli, 40 mm attālums | Vertikāli, 49 mm attālums | \\(110 \times 128 \times 10\text{ mm}\\) | \\(120 \times 148 \times 10\text{ mm}\\) |
-| 3 skrūves | Vertikāli, \\(2 \times 40\text{ mm}\\) | Vertikāli, \\(2 \times 49\text{ mm}\\) | \\(110 \times 168 \times 10\text{ mm}\\) | \\(120 \times 198 \times 10\text{ mm}\\) |
-| 4 skrūves | 2 rindās pa 2 (\\(44 \times 40\text{ mm}\\)) | 2 rindās pa 2 (\\(53 \times 49\text{ mm}\\)) | \\(154 \times 128 \times 10\text{ mm}\\) | \\(173 \times 148 \times 10\text{ mm}\\) |
-| 6 skrūves | 2 rindās pa 3 (\\(44 \times 80\text{ mm}\\)) | 2 rindās pa 3 (\\(53 \times 98\text{ mm}\\)) | \\(154 \times 168 \times 10\text{ mm}\\) | \\(173 \times 198 \times 10\text{ mm}\\) |
-
----
-
-### 3. Savienojuma šķērsspēka nestspēja (kN) IPE profiliem
-*Auss biezums \\(t = 10\text{ mm}\\), S355 tērauds. Noteicošā ir sijas sieniņas bīde vai skrūvju nestspēja.*
-
-| Profils | Sieniņa \\(t_w\\) (mm) | 2 × M16 | 3 × M16 | 4 × M16 (2x2) | 6 × M16 (2x3) | 2 × M20 | 3 × M20 | 4 × M20 (2x2) | 6 × M20 (2x3) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| IPE 180 | 5.3 | 76 | 114 | 152 | 228 | 119 | — | 238 | — |
-| IPE 200 | 5.6 | 80 | 120 | 160 | 240 | 126 | — | 251 | 376 |
-| IPE 240 | 6.2 | 89 | 133 | 178 | 266 | 139 | 209 | 278 | 418 |
-| IPE 300 | 7.1 | 101 | 152 | 203 | 304 | 159 | 239 | 318 | 478 |
-| IPE 360 | 8.0 | 114 | 171 | 228 | 342 | 179 | 269 | 359 | 538 |
-| IPE 400 | 8.6 | 123 | 184 | 245 | 368 | 193 | 289 | 386 | 578 |
-| IPE 450 | 9.4 | 134 | 201 | 268 | 403 | 211 | 316 | 421 | 632 |
-| IPE 500 | 10.2 | 146 | 218 | 291 | 437 | 229 | 343 | 458 | 687 |
-
----
-
-### 4. Savienojuma šķērsspēka nestspēja (kN) HEA profiliem
-
-| Profils | Sieniņa \\(t_w\\) (mm) | 2 × M16 | 3 × M16 | 4 × M16 (2x2) | 6 × M16 (2x3) | 2 × M20 | 3 × M20 | 4 × M20 (2x2) | 6 × M20 (2x3) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| HEA 160 | 6.0 | 86 | 129 | 172 | 258 | 135 | — | 269 | — |
-| HEA 180 | 6.0 | 86 | 129 | 172 | 258 | 135 | — | 269 | — |
-| HEA 200 | 6.5 | 93 | 139 | 186 | 279 | 146 | 219 | 292 | 437 |
-| HEA 240 | 7.5 | 107 | 161 | 215 | 322 | 168 | 253 | 337 | 505 |
-| HEA 260 | 7.5 | 107 | 161 | 215 | 322 | 168 | 253 | 337 | 505 |
-| HEA 280 | 8.0 | 114 | 171 | 228 | 342 | 179 | 269 | 359 | 538 |
-| HEA 300 | 8.5 | 122 | 182 | 243 | 365 | 191 | 287 | 383 | 574 |
-
-*Slodžu grupu krāsu kodi (projektēšanas atvieglošanai):*
-- *Zaļš: \\(< 100\text{ kN}\\)*
-- *Zils: \\(100 \dots 200\text{ kN}\\)*
-- *Gaiši oranžs: \\(200 \dots 300\text{ kN}\\)*
-- *Tumši oranžs: \\(> 300\text{ kN}\\)*
-
----
-
-## Metinājuma šuves izvēle saskaņā ar skrūvju nestspēju
-
-Lai garantētu, ka savienojuma metinājums nav vājākais posms, šuves tiek dimensionētas pēc nosacījuma:
-\\[V_{Rd,\text{weld}} \ge 1.2 \cdot V_{Rd,\text{bolts}}\\]
-Auss tiek metināta ar divpusēju stūra šuvi (rīkle \\(a\\)) pie nesošā elementa.
-
-| Skrūves | Skrūvju grupas nestspēja | Nepieciešamā šuves pretestība | Auss augstums | Izvēlētais šuves biezums \\(a\\) | Šuvju faktiskā nestspēja |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| 2 × M16 | 121 kN | 145 kN | 128 mm | **\\(a = 4\text{ mm}\\)** | 149 kN |
-| 3 × M16 | 181 kN | 217 kN | 168 mm | **\\(a = 5\text{ mm}\\)** | 249 kN |
-| 4 × M16 | 241 kN | 289 kN | 128 mm | **\\(a = 7\text{ mm}\\)** | 334 kN |
-| 6 × M16 | 362 kN | 434 kN | 168 mm | **\\(a = 8\text{ mm}\\)** | 481 kN |
-| 2 × M20 | 188 kN | 226 kN | 148 mm | **\\(a = 6\text{ mm}\\)** | 270 kN |
-| 3 × M20 | 282 kN | 338 kN | 198 mm | **\\(a = 6\text{ mm}\\)** | 361 kN |
-| 4 × M20 | 376 kN | 451 kN | 148 mm | **\\(a = 9\text{ mm}\\)** | 481 kN |
-| 6 × M20 | 565 kN | 678 kN | 198 mm | **\\(a = 9\text{ mm}\\)** | 723 kN |
-
----
-
-## Rekomendētie risinājumi pēc siju šķērsgriezuma
-
-| Profils | Profila augstums | Ieteicamais mezgla risinājums | Alternatīvais risinājums |
-| :--- | :---: | :--- | :--- |
-| IPE 180 | 180 mm | 3 × M16 vertikāli (114 kN) | 4 × M16 rindā 2x2 (152 kN) |
-| IPE 200 | 200 mm | 4 × M16 rindā 2x2 (160 kN) | 4 × M20 rindā 2x2 (251 kN) |
-| IPE 240 | 240 mm | 4 × M20 rindā 2x2 (278 kN) | 3 × M20 vertikāli (209 kN) |
-| IPE 300+ | 300+ mm | 6 × M20 rindā 2x3 (478+ kN) | 4 × M20 rindā 2x2 (318+ kN) |
-| HEA 160-180 | 160-180 mm | 3 × M16 vertikāli (129 kN) | 4 × M16 rindā 2x2 (172 kN) |
-| HEA 200 | 200 mm | 4 × M20 rindā 2x2 (292 kN) | 3 × M20 vertikāli (219 kN) |
-| HEA 240+ | 240+ mm | 6 × M20 rindā 2x3 (505+ kN) | 4 × M20 rindā 2x2 (337+ kN) |
-
----
-
-## Rekomendētie risinājumi pēc šķērsspēka lieluma
-
-| Aprēķina šķērsspēks \\(V_{Ed}\\) | 1. Izvēles risinājums | 2. Izvēles risinājums | 3. Izvēles risinājums |
-| :--- | :--- | :--- | :--- |
-| \\(50 \dots 100\text{ kN}\\) | 3 × M16 vertikāli | 2 × M16 vertikāli | 2 × M20 vertikāli |
-| \\(100 \dots 150\text{ kN}\\) | 4 × M16 (2x2) | 3 × M16 vertikāli | 2 × M20 vertikāli |
-| \\(150 \dots 250\text{ kN}\\) | 4 × M20 (2x2) | 4 × M16 (2x2) | 3 × M20 vertikāli |
-| \\(250 \dots 400\text{ kN}\\) | 6 × M20 (2x3) | 6 × M16 (2x3) | 4 × M20 (2x2) |
-| \\(> 400\text{ kN}\\) | 6 × M20 (2x3) | 6 × M20 (2x3) | 6 × M20 (2x3) |
-
----
-
-## Siju augstuma ierobežojumi skrūvju izvietošanai
-
-Lai skrūves fiziski ietilptu sijas augstumā, ievērojot minimālos attālumus līdz siju plauktiem un rādiusiem:
-
-| Skrūvju konfigurācija | Nepieciešamais sijas sieniņas augstums | Piemērojamie IPE/HEA profili |
+| Nosacījums | Vērtība M20 skrūvei (\\(d_0 = 22\\) mm) | Avots |
 | :--- | :---: | :--- |
-| 3 × M16 vertikāli | 168 mm | IPE 180+ / HEA 160+ |
-| 3 × M20 vertikāli | 198 mm | IPE 240+ / HEA 200+ |
-| 6 × M16 (2x3) | 208 mm | IPE 240+ / HEA 200+ |
-| 6 × M20 (2x3) | 296 mm | IPE 360+ / HEA 280+ |
+| Minimālais malas attālums \\(e_1, e_2\\) | 27 mm (\\(1.2 d_0\\)) | LVS EN 1993-1-8 3.3. tab. |
+| Ieteicamais malas attālums pagriešanās spējai | 40 mm (\\(2 d\\)) | SCI P358 5.3 |
+| Vertikālais solis | \\(\ge 53\\) mm (\\(2.4 d_0\\)), ieteicams 70 mm | 3.3. tab.; SCI P358 |
+| Auss augstums | \\(\ge 0.6 \cdot h\\) un \\(\le d - 10\\) mm | SCI P358 5.3; montāžas pielaide |
+| Auss vai sijas sieniņas biezums | \\(\le 0.42 d = 8.4\\) mm (S355) vai \\(\le 0.5 d = 10\\) mm (S275) | SCI P358 5.3 |
+| Auss šuve | divpusēja, \\(a \ge 0.5 t_p\\) (S275) vai \\(a \ge 0.6 t_p\\) (S355) | SCI P358 C.3 |
+
+- \\(d = h - 2 t_f - 2 r\\) ir **sieniņas taisnā daļa** starp noapaļojumiem. Auss, kas ir garāka par \\(d\\), balstās uz noapaļojuma un nepiekļaujas sieniņai.
+- Auss augstums vismaz \\(0.6 h\\) notur sijas galu pret sagriešanos.
+- Vertikālais solis ekscentricitātes dēļ ir arī solis **perpendikulāri** horizontālajam spēkam, tāpēc tam jābūt vismaz \\(2.4 d_0\\), nevis \\(2.2 d_0\\).
+- Biezuma nosacījumam pietiek, ja to izpilda auss **vai** sijas sieniņa. Ja sieniņa ir biezāka par 8.4 mm (IPE 400 un lielākas, HEA 300), 10 mm biezu ausi izgatavo no S275.
+
+### 2. Ekscentricitāte
+
+Skrūvju rinda atrodas attālumā \\(z\\) no balsta virsmas, tāpēc skrūves uzņem ne tikai šķērsspēku, bet arī momentu \\(V_{Ed} \cdot z\\). Vienai vertikālai rindai ar \\(n\\) skrūvēm un soli \\(p_1\\):
+
+\\[V_{Rd} = \frac{n \cdot F_{v,Rd}}{\sqrt{1 + \left(\dfrac{6 z}{(n+1) \cdot p_1}\right)^2}}\\]
+
+Urbumu malu spiedi ausī un sijas sieniņā pārbauda tāpat, ar atsevišķu nestspēju vertikālajam un horizontālajam spēkam (SCI P358, 2. pārbaude).
+
+> **Svarīgi:** Agrākajās šīs nodaļas tabulās ekscentricitāte nebija ņemta vērā, un nestspējas bija ievērojami par lielu. Piemēram, IPE 180 ar 2 × M20 tabulā bija 119 kN, bet ar ekscentricitāti ir 78 kN, un ar 50 mm soli tikai 35 kN.
+
+### 3. Ieteicamās ausis IPE profiliem
+
+*Auss \\(t_p = 10\\) mm un platums 90 mm, \\(e_2 = 40\\) mm, sprauga pie balsta 10 mm, \\(z = 50\\) mm, sija S355, sijas gals bez izgriezuma.*
+
+| Profils | \\(t_w\\) (mm) | \\(d\\) (mm) | Skrūves | Izvietojums \\(e_1 / p_1 / e_1\\) (mm) | Auss augstums (mm) | \\(V_{Rd}\\) (kN) | Noteicošais |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| IPE 180 | 5.3 | 146 | 2 × M20 | 30 / 70 / 30 | 130 | **78** | sieniņas spiede |
+| IPE 200 | 5.6 | 159 | 2 × M20 | 30 / 70 / 30 | 130 | **83** | sieniņas spiede |
+| IPE 220 | 5.9 | 178 | 2 × M20 | 40 / 70 / 40 | 150 | **87** | sieniņas spiede |
+| IPE 240 | 6.2 | 190 | 2 × M20 | 40 / 70 / 40 | 150 | **91** | sieniņas spiede |
+| IPE 270 | 6.6 | 220 | 2 × M20 | 50 / 80 / 50 | 180 | **112** | sieniņas spiede |
+| IPE 300 | 7.1 | 249 | 2 × M20 | 50 / 80 / 50 | 180 | **118** | skrūves |
+| IPE 300 | 7.1 | 249 | 3 × M20 | 40 / 2×70 / 40 | 220 | **193** | skrūves |
+| IPE 330 | 7.5 | 271 | 3 × M20 | 40 / 2×70 / 40 | 220 | **193** | skrūves |
+| IPE 360 | 8.0 | 299 | 3 × M20 | 40 / 2×70 / 40 | 220 | **193** | skrūves |
+| IPE 400 | 8.6 | 331 | 4 × M20 | 40 / 3×70 / 40 | 290 | **286** | skrūves |
+| IPE 450 | 9.4 | 379 | 4 × M20 | 40 / 3×70 / 40 | 290 | **286** | skrūves |
+| IPE 500 | 10.2 | 426 | 5 × M20 | 40 / 4×70 / 40 | 360 | **383** | skrūves |
+
+### 4. Ieteicamās ausis HEA profiliem
+
+| Profils | \\(t_w\\) (mm) | \\(d\\) (mm) | Skrūves | Izvietojums \\(e_1 / p_1 / e_1\\) (mm) | Auss augstums (mm) | \\(V_{Rd}\\) (kN) | Noteicošais |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| HEA 160 | 6.0 | 104 | — | auss ar 2 × M20 neietilpst | — | — | skat. zemāk |
+| HEA 180 | 6.0 | 122 | — | auss ar 2 × M20 bez pielaides | — | — | skat. zemāk |
+| HEA 200 | 6.5 | 134 | 2 × M20 | 30 / 60 / 30 | 120 | **71** | sieniņas spiede |
+| HEA 220 | 7.0 | 152 | 2 × M20 | 30 / 70 / 30 | 130 | **103** | sieniņas spiede |
+| HEA 240 | 7.5 | 164 | 2 × M20 | 40 / 70 / 40 | 150 | **108** | skrūves |
+| HEA 260 | 7.5 | 177 | 2 × M20 | 40 / 70 / 40 | 150 | **108** | skrūves |
+| HEA 280 | 8.0 | 196 | 2 × M20 | 50 / 80 / 50 | 180 | **118** | skrūves |
+| HEA 300 | 8.5 | 208 | 2 × M20 | 50 / 80 / 50 | 180 | **118** | skrūves |
+
+**Piezīmes par abām tabulām:**
+
+- Pārbaudīta skrūvju grupa, urbumu malu spiede ausī un sieniņā, auss bruto un neto bīde, liece un bloka izraušana, kā arī sijas sieniņas bīde un bloka izraušana. Aprēķins ir skriptā `tools/auss_savienojums.py`.
+- Auss rēķināta ar S355 (\\(f_u = 490\text{ N/mm}^2\\)). IPE 400–500 un HEA 300 tabulas vērtības ir pārbaudītas arī ar S275 ausi.
+- Ausīm ar \\(e_1 = 30\\) mm malas attālums atbilst LVS EN 1993-1-8, bet ir mazāks par ieteicamajiem 40 mm. Tajās lielu sijas gala pagriezienu nepieļauj vai izvēlas gala plāksni.
+- Balsta elementa (galvenās sijas vai kolonnas sieniņas) lokālā nestspēja, saites spēki un sijas ar izgrieztu plauktu jāpārbauda atsevišķi.
+- Sijām no S235 vai S275 visas tabulas vērtības piesardzīgi reizina ar \\(f_y / 355\\) vai pārrēķina, jo sieniņa var kļūt noteicošā arī tur, kur S355 sijai noteicošās ir skrūves.
+
+### 5. Ja auss neietilpst vai nepietiek
+
+- **HEA 160 un HEA 180:** izvēlas gala plāksni vai balsta galdiņu. Ausi garāku par \\(d\\) neliek.
+- **Lielāka slodze:** vispirms garāka vertikāla rinda, tad gala plāksne. Otra vertikālā rinda (2 × 2, 2 × 3) palielina ekscentricitāti, tāpēc nestspēja **nedubultojas**; to rēķina atsevišķi.
+- **Garāka sprauga** (piemēram, pie galvenās sijas platā plaukta) palielina \\(z\\) un ātri samazina nestspēju. Ja \\(z > t_p / 0.15\\) (10 mm ausij 67 mm), jāpārbauda arī auss sāniskā klupšana.
+
+### 6. Auss metinājums
+
+Ausi metina ar divpusēju stūra šuvi visā augstumā. Šuve ir **pilnas stiprības**, jo tā uzņem gan šķērsspēku, gan neaprēķināto momentu:
+
+| Auss biezums \\(t_p\\) | S275: \\(a \ge 0.5 t_p\\) | S355: \\(a \ge 0.6 t_p\\) |
+| :---: | :---: | :---: |
+| 8 mm | 4 mm | 5 mm |
+| 10 mm | 5 mm | 6 mm |
+| 12 mm | 6 mm | 8 mm |
+
+**Avots:** [SCI P358 „Joints in steel construction: Simple joints to Eurocode 3”](https://www.steelconstruction.info/images/a/a9/SCI_P358.pdf), 5. nodaļa un C pielikums.

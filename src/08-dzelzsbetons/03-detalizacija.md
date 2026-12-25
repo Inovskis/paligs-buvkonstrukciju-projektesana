@@ -22,8 +22,8 @@ Plātnes brīvajām (nebalstītajām) malām (piemēram, pie konsolēm, kāpņu 
 ### Garenstiegrojums (LVS EN 1992-1-1 9.5.2. punkts)
 - **Minimālais stieņu skaits:**
   - Taisnstūra un poligonālām kolonnām katrā stūrī jāizvieto vismaz viens stienis (taisnstūra kolonnām — vismaz 4 stieņi);
-  - Apaļām kolonnām minimālais garenstieņu skaits ir **6 stieņi** (nevis 4).
-- **Stieņu diametrs:** Minimālais garenstieņu diametrs ir \\(\phi ≥ 8 mm\\) (Latvijas praksē parasti izmanto \\(\phi ≥ 12 mm\\)).
+  - Apaļām kolonnām standarts prasa vismaz 4 stieņus (9.5.2(4)), praksē liek vismaz **6 stieņus**.
+- **Stieņu diametrs:** Minimālais garenstieņu diametrs Latvijā ir \\(\phi ≥ 12 mm\\) (LVS EN 1992-1-1:2005/NA:2019 NA.2.9. punkts; Eirokodeksā ieteikts 8 mm).
 - **Attālumi:** Spiestajā zonā attālums starp diviem blakus esošiem garenstieņiem nedrīkst pārsniegt **\\(150 mm\\)** no stieņa, kas ir nostiprināts ar aptveri (LVS EN 1992-1-1 9.5.3(6)).
 
 ### Šķērsstiegrojums (Aptveres)

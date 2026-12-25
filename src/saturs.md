@@ -65,6 +65,7 @@
 - [Saliekamais dzelzsbetons](08-dzelzsbetons/06-saliekamais.md)
 - [Dobumoto plātņu (HCS) montāža un nosacījumi](08-dzelzsbetons/06a-hcs-montaza.md)
 - [Stiegrojuma metināšana pēc DIN 4099](08-dzelzsbetons/07-metinasana.md)
+- [Iebetonētas detaļas un enkuri](08-dzelzsbetons/08-iebetonetas-detalas.md)
 
 ---
 
@@ -76,6 +77,7 @@
 - [Tērauda konstrukciju savienojumi](09-terauds/04-savienojumi.md)
 - [Kopņu projektēšana](09-terauds/05-kopnes.md)
 - [Ugunsdrošība](09-terauds/06-uguns.md)
+- [Kolonnu un statņu pamatnes](09-terauds/07-pamatnes.md)
 
 ---
 

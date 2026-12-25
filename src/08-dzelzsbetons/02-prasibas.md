@@ -118,12 +118,25 @@ Minimālajiem tīrajiem horizontālajiem un vertikālajiem attālumiem starp pri
 
 ## Maksimālais attālums starp stiegrām (aptveru solis)
 
-Maksimālais attālums starp kolonnu šķērsstiegrojuma stiegrām (aptveru solis) \\(s_{cl,tmax}\\) nedrīkst pārsniegt mazāko no šādiem lielumiem:
-- \\(20 \cdot \phi_{min}\\) (kur \\(\phi_{min}\\) ir garenstiegrojuma minimālais diametrs);
+Maksimālais attālums starp kolonnu šķērsstiegrojuma stiegrām (aptveru solis) \\(s_{cl,tmax}\\) nedrīkst pārsniegt mazāko no šādiem lielumiem (LVS EN 1992-1-1:2005/NA:2019 NA.2.10. punkts):
+- \\(15 \cdot \phi_{min}\\) (kur \\(\phi_{min}\\) ir garenstiegrojuma minimālais diametrs);
 - kolonnas mazākais šķērsgriezuma izmērs (platums vai augstums);
 - \\(400 mm\\).
 
-*Piezīme: Šķērsstiegrojuma solis jāsamazina par koeficientu \\(0.6\\) (t.i., \\(0.6 \cdot s_{cl,tmax}\\)) zonās virs un zem sijām viena stāva augstumā, kā arī stieņu pārlaidumu zonās, ja garenstieņu diametrs \\(\phi > 14 mm\\).*
+*Eirokodeksā ieteiktā vērtība ir \\(20 \cdot \phi_{min}\\), bet Latvijas nacionālajā pielikumā tā ir \\(15 \cdot \phi_{min}\\).*
+
+| Mazākais garenstienis | \\(\phi 12\\) | \\(\phi 16\\) | \\(\phi 20\\) | \\(\phi 25\\) |
+| :--- | :---: | :---: | :---: | :---: |
+| Lielākais solis \\(15 \cdot \phi_{min}\\) (mm) | 180 | 240 | 300 | 375 |
+| Sabiezinātais solis \\(0.6 \cdot 15 \cdot \phi_{min}\\) (mm) | 108 | 144 | 180 | 225 |
+
+*Pirmo rindu vēl ierobežo kolonnas mazākais izmērs un 400 mm, bet otro šo pašu vērtību 0.6 daļa (tātad ne vairāk par 240 mm).*
+
+**Soli samazina ar koeficientu \\(0.6\\)** (LVS EN 1992-1-1 9.5.3(4)):
+- virs un zem sijas vai plātnes posmā, kura garums ir vienāds ar **kolonnas šķērsgriezuma lielāko izmēru** (nevis visa stāva augstumā);
+- garenstieņu pārlaidumu vietās, ja lielākais garenstieņa diametrs \\(\phi > 14\\) mm; pārlaiduma garumā vajag vismaz 3 vienmērīgi izvietotas skavas. Papildus jāievēro 8.7.4. punkts.
+
+**Praksē** skavas papildus sabiezina kolonnas augšā un apakšā enkuru garumā un pie [iebetonētām detaļām](08-iebetonetas-detalas.md).
 
 ---
 
